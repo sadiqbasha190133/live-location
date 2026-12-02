@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Weather App</title>
+    <!-- <title>Weather App</title>
     <style>
         /* Reset */
         * {
@@ -106,8 +106,8 @@
         <h2>Weather App</h2>
         <p class="location"><span id="city">City</span>, <span id="country">Country</span></p>
 
-        <!-- Weather Icon -->
-        <div class="weather-icon">
+        <-- Weather Icon -->
+        <!-- <div class="weather-icon">
             <img src="/weather.png" alt="Weather Icon">
         </div>
 
@@ -117,6 +117,213 @@
         </div>
 
         <button id="check-weather">Check Weather</button>
+    </div> -->
+
+
+    <title>Girl Discovery</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff758c, #ff7eb3, #a18cd1);
+        }
+
+        .discovery-card {
+            width: 100%;
+            max-width: 370px;
+            background: white;
+            border-radius: 24px;
+            padding: 25px;
+            box-shadow: 0 20px 45px rgba(90, 30, 70, 0.25);
+            text-align: center;
+        }
+
+        .app-icon {
+            width: 65px;
+            height: 65px;
+            background: #ffe4ec;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 32px;
+            margin: 0 auto 15px;
+        }
+
+        .title {
+            font-size: 25px;
+            color: #29243a;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: #a09aad;
+            margin-bottom: 22px;
+        }
+
+        .profile-image {
+            width: 100%;
+            height: 330px;
+            border-radius: 18px;
+            overflow: hidden;
+            position: relative;
+            background: linear-gradient(135deg, #ffc3a0, #ffafbd);
+            margin-bottom: 18px;
+        }
+
+        .profile-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .profile-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 25px 18px;
+            text-align: left;
+            color: white;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+        }
+
+        .profile-name {
+            font-size: 23px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .profile-details {
+            font-size: 14px;
+            opacity: 0.95;
+        }
+
+        .online-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: rgba(255, 255, 255, 0.9);
+            color: #22a06b;
+            padding: 7px 12px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .profile-bio {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #777487;
+            margin: 15px 0 20px;
+        }
+
+        .location-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            color: #8e8a9e;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #ff4d8d, #e91e63);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s ease;
+            box-shadow: 0 6px 18px rgba(233, 30, 99, 0.2);
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(233, 30, 99, 0.3);
+        }
+
+        button:disabled {
+            opacity: 70%;
+            cursor: not-allowed;
+        }
+
+        .footer {
+            color: #b0aabd;
+            font-size: 12px;
+            margin-top: 18px;
+        }
+
+        @media(max-width: 500px) {
+            .discovery-card {
+                padding: 20px;
+            }
+
+            .profile-image {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="discovery-card">
+
+        <div class="app-icon">💖</div>
+
+        <h2 class="title">Find Your Vibe</h2>
+        <p class="subtitle">Discover beautiful people around you</p>
+
+        <div class="profile-image">
+
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80"
+                 alt="Profile">
+
+            <div class="online-badge">● Online</div>
+
+            <div class="profile-overlay">
+                <div class="profile-name">Sophia, 24</div>
+                <div class="profile-details">✨ Lifestyle · Travel · Music</div>
+            </div>
+
+        </div>
+
+        <p class="profile-bio">
+            Love spontaneous trips, sunsets, good coffee and meaningful conversations.
+            Looking for someone who makes ordinary days extraordinary.
+        </p>
+
+        <div class="location-row">
+            📍 <span id="city">Bengaluru</span>,
+            <span id="country">India</span>
+        </div>
+
+        <button id="check-weather">
+            💕 Search More Hot Girls
+        </button>
+
+        <p class="footer">
+            Discover · Connect · Enjoy
+        </p>
+
+
     </div>
 
 
